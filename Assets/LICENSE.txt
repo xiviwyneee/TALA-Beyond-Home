@@ -1,0 +1,6 @@
+Original artwork in this directory and procedural audiovisual assets in this project are dedicated to the public domain under CC0 1.0 Universal.
+To the extent possible under law, the creators waive all copyright and related or neighboring rights to these original assets. The work is provided without warranty.
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+This dedication does not apply to Godot Engine, .NET, or their bundled third-party components.
+Third-party CC0 artwork by Matt Walkden is included in LunarBattle with its original license and README.
+Assets/ColonyCrew is third-party artwork by reodesuxz under its included game-use license, which has its own restrictions. The project CC0 dedication does not apply to those files.
